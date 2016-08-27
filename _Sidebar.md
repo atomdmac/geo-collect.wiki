@@ -1,1 +1,1 @@
-# [API Specification](https://github.com/atomdmac/geo-collect/wiki/API-Specification)
+## [API Specification](https://github.com/atomdmac/geo-collect/wiki/API-Specification)
